@@ -19,4 +19,4 @@ golint:
 	@echo "==> Checking source code against linters..."
 	golint ./...
 
-.PHONY: build test fmt lint
+.PHONY: build test fmt lint golint
